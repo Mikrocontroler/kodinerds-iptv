@@ -5068,7 +5068,7 @@ tv:
         name: Das Erste HD
         quality: hd
         radio: false
-        tvg_id: DasErste.de
+        tvg_id: ARD.de
         tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/daserstehd.png
         tvg_name: Das Erste HD
         url: https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
